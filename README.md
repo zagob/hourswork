@@ -30,13 +30,10 @@ You need Node.js, pnpm, a PostgreSQL database and a [Clerk](https://clerk.com) a
    pnpm install
    ```
 
-2. Create a `.env` file with your own values:
+2. Copy the example file and fill in your own values:
 
-   ```env
-   DATABASE_URL="postgresql://user:password@localhost:5432/hourswork"
-   NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=""
-   CLERK_SECRET_KEY=""
-   NEXT_PUBLIC_BASE_URL="http://localhost:3000"
+   ```bash
+   cp .env.example .env
    ```
 
 3. Create the tables and run the app:
